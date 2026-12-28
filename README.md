@@ -79,7 +79,6 @@ _The response screenshot uses a simulated wallet and model. The tool calls run o
 
 Matching counts each distinct technology twice and each topic once. Ties keep catalog order. The matcher normalizes aliases and word boundaries, so “trust” does not match Rust. It skips contact addresses and links before scoring so a recruiter’s email domain cannot imply .NET experience. This normalization is for relevance. It does not redact the question sent to the visitor’s provider. A bare SDK Engineer or Platform Engineer title uses an explicitly labeled set of related skills. The presets summarize the linked openings. A keyword match provides a discussion starting point. It cannot establish eligibility, seniority, commercial scale or prior employment in the target role.
 
-
 ### Code conventions
 
 - Run `npm run format` to write Prettier formatting and `npm run format:check` to verify it. EditorConfig and Git normalize indentation and line endings. The npm lockfile stays under npm’s control.
