@@ -1,0 +1,83 @@
+.working,
+.speaker,
+.problem {
+  display: flex;
+  align-items: center;
+}
+
+.transcript {
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #35343f transparent;
+  flex: 1;
+  padding: 8px 12px 24px;
+  margin: 0 -12px;
+}
+
+.turn {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin-top: 24px;
+}
+
+.question {
+  align-self: flex-end;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 16px;
+  border-radius: 21px 21px 5px 21px;
+  background: #282632;
+  line-height: 1.5;
+  max-width: 88%;
+  padding: 13px 18px;
+}
+
+.speaker {
+  gap: 9px;
+  font-weight: 560;
+  letter-spacing: -0.2px;
+  font-size: 15px;
+  margin: 25px 0 4px;
+}
+
+.speaker .logo {
+  width: 23px;
+  height: 23px;
+}
+
+.working,
+.notice,
+.problem {
+  color: #c3c0cc;
+  font-size: 15px;
+  gap: 10px;
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+.working svg {
+  color: var(--purple);
+}
+
+.problem {
+  justify-content: space-between;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 720px) {
+  .question {
+    max-width: 95%;
+    font-size: 15px;
+  }
+}

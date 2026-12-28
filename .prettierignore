@@ -1,0 +1,2 @@
+# npm maintains the lockfile. Build products are covered by .gitignore.
+package-lock.json

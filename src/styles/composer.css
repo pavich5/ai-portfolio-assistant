@@ -1,0 +1,250 @@
+.composer-zone {
+  margin-top: 36px;
+  position: relative;
+}
+
+.composer {
+  padding: 20px 16px 15px 21px;
+  border: 1px solid transparent;
+  border-radius: 24px;
+  background:
+    linear-gradient(110deg, #1e1d26, #1a1921 82%) padding-box,
+    linear-gradient(120deg, #575264, #34323d 40%, #494353) border-box;
+  box-shadow:
+    0 10px 40px #0003,
+    0 0 70px #6843c00a;
+  transition: box-shadow 0.25s;
+}
+
+.composer:focus-within {
+  box-shadow:
+    0 0 0 1px #b598ffbd,
+    0 0 46px #7641d31a,
+    0 14px 40px #0004;
+}
+
+.composer textarea {
+  outline: 0;
+  width: 100%;
+  resize: none;
+  padding: 1px 3px;
+  min-height: 56px;
+  display: block;
+  line-height: 1.52;
+  font-size: 17px;
+  letter-spacing: -0.16px;
+  field-sizing: content;
+  max-height: min(25dvh, 200px);
+}
+
+.composer-bar {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-top: 12px;
+}
+
+.source-button {
+  height: 34px;
+  border: 1px solid #ffffff1f;
+  background-color: #ffffff06;
+  padding: 0 12px;
+  border-radius: 24px;
+  font-size: 13px;
+  font-weight: 480;
+  color: #d3d2dd;
+  gap: 7px;
+}
+
+.source-button svg {
+  color: #bfbccb;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.status,
+.count {
+  color: #a7a5b6;
+  font-size: 12.5px;
+  letter-spacing: -0.05px;
+}
+
+.status {
+  min-width: 24px;
+  min-height: 36px;
+}
+
+.status > span:last-child {
+  max-width: 155px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.send {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  background: var(--accent);
+  color: #171120;
+  border-radius: 50%;
+}
+
+.send:disabled {
+  background: #b3a1e8;
+}
+
+.input-note {
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 10px 8px 0;
+  color: var(--muted);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.input-note [role="alert"],
+.error {
+  color: #ffb0ae;
+}
+
+.prompts {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 23px;
+}
+
+.prompts svg {
+  color: #b9a2ff;
+}
+
+.prompts button:nth-child(2) svg {
+  color: #f1b98f;
+}
+
+.prompts button:nth-child(3) svg {
+  color: #8dbbff;
+}
+
+.prompts button:nth-child(4) svg {
+  color: #73d5c2;
+}
+
+.chatting .composer-zone {
+  margin: 0;
+}
+
+.chatting .composer {
+  padding: 14px 16px 12px 20px;
+}
+
+.chatting textarea {
+  min-height: 34px;
+}
+
+@media (max-width: 720px) {
+  .composer-zone {
+    margin-top: 27px;
+  }
+
+  .composer,
+  .chatting .composer {
+    padding: 16px 13px 12px 15px;
+    border-radius: 21px;
+  }
+
+  .composer textarea {
+    font-size: 16px;
+    min-height: 56px;
+  }
+
+  .composer-bar {
+    gap: 11px;
+  }
+
+  .source-button {
+    padding: 0 11px;
+    font-size: 12px;
+    height: 35px;
+    gap: 6px;
+  }
+
+  .send {
+    width: 39px;
+    height: 39px;
+  }
+
+  .status,
+  .count {
+    font-size: 11.5px;
+    gap: 6px;
+  }
+
+  .status > span:last-child {
+    max-width: 116px;
+  }
+
+  .count + .status > span:last-child {
+    display: none;
+  }
+
+  .prompts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+    width: 100%;
+    max-width: 365px;
+    margin: 19px auto 0;
+  }
+
+  .prompts button {
+    font-size: 13.5px;
+    min-height: 43px;
+    padding: 0 9px;
+  }
+
+  .chatting .composer textarea {
+    min-height: 30px;
+  }
+}
+
+@media (max-width: 385px) {
+  .status {
+    font-size: 11.5px;
+    gap: 5px;
+  }
+
+  .full-status {
+    display: none;
+  }
+
+  .status > span:last-child {
+    text-transform: capitalize;
+  }
+
+  .composer-bar {
+    gap: 7px;
+  }
+
+  .source-button {
+    padding: 0 8px;
+  }
+}
+
+@media (max-height: 650px) {
+  .composer-zone {
+    margin-top: 19px;
+  }
+
+  .prompts {
+    margin-top: 14px;
+  }
+
+  .chatting .composer textarea {
+    max-height: 82px;
+  }
+}

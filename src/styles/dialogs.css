@@ -1,0 +1,195 @@
+.tabs,
+.presets,
+.account,
+.privacy,
+.search,
+.dialog-header {
+  display: flex;
+  align-items: center;
+}
+
+dialog {
+  background: #191920;
+  border-radius: 24px;
+  border: 1px solid #ffffff24;
+  color: var(--ink);
+  box-shadow: 0 20px 100px #000a;
+  max-width: calc(100% - 32px);
+  max-height: 90dvh;
+  width: 550px;
+  padding: 0;
+  overflow: auto;
+}
+
+dialog::backdrop {
+  background: #040309bc;
+  backdrop-filter: blur(9px);
+}
+
+.dialog-content {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(90dvh - 2px);
+  padding: 22px 26px 25px;
+}
+
+.dialog-header {
+  justify-content: space-between;
+  gap: 12px;
+  margin-right: -7px;
+}
+
+.subtext,
+.install p,
+.error,
+.match-status,
+.record-scroll > p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #b9b7c5;
+  margin-top: 10px;
+}
+
+.tabs,
+.presets {
+  gap: 7px;
+  margin-top: 20px;
+}
+
+.tabs {
+  background: #111117;
+  border: 1px solid #ffffff0d;
+  padding: 4px;
+  border-radius: 12px;
+}
+
+.tabs button,
+.presets button {
+  min-height: 36px;
+  padding: 0 11px;
+  font-size: 13px;
+  color: #b9b7c5;
+}
+
+.tabs button {
+  flex: 1;
+  border-radius: 9px;
+  white-space: nowrap;
+}
+
+.tabs [aria-pressed="true"],
+.presets [aria-pressed="true"] {
+  color: #f5f3ff;
+  background: #34323f;
+}
+
+.search,
+.job {
+  background: #121218;
+  border-radius: 12px;
+  color: var(--ink);
+  border: 1px solid #ffffff1a;
+  gap: 10px;
+  padding: 12px 14px;
+  margin-top: 16px;
+}
+
+.search svg {
+  color: var(--muted);
+}
+
+.search input {
+  outline: none;
+  width: 100%;
+  font-size: 16px;
+}
+
+.job {
+  min-height: 76px;
+  resize: vertical;
+  line-height: 1.5;
+  font-size: 16px;
+}
+
+.job:focus,
+.search:focus-within {
+  outline: 1px solid var(--purple);
+}
+
+.wide {
+  width: 100%;
+  justify-content: center;
+  min-height: 43px;
+  margin-top: 15px;
+  gap: 8px;
+}
+
+.link.wide {
+  margin-top: 3px;
+  font-weight: 480;
+}
+
+.account {
+  margin-top: 18px;
+  gap: 10px;
+  overflow-wrap: anywhere;
+}
+
+.install {
+  margin-top: 20px;
+  background: #111117;
+  border: 1px solid var(--line);
+  padding: 17px;
+  border-radius: 16px;
+}
+
+.install p {
+  margin-top: 5px;
+}
+
+.privacy {
+  gap: 10px;
+  align-items: flex-start;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+  color: #b4b1c3;
+  line-height: 1.55;
+  padding-top: 16px;
+  margin-top: 16px;
+}
+
+.privacy svg {
+  margin-top: 2px;
+}
+
+.error {
+  color: #ffb0ae;
+}
+
+@media (max-width: 720px) {
+  .dialog-content {
+    padding: 17px 19px 22px;
+  }
+
+  .tabs {
+    gap: 4px;
+  }
+
+  .tabs button,
+  .presets button {
+    font-size: 12px;
+    padding: 0 7px;
+  }
+
+  .tabs button:last-child {
+    flex: 1.25;
+  }
+}
+
+@media (max-width: 385px) {
+  .tabs button,
+  .presets button {
+    font-size: 11px;
+    padding: 0 5px;
+  }
+}

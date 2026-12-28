@@ -1,0 +1,92 @@
+.record-head,
+.terms,
+.terms li {
+  display: flex;
+  align-items: center;
+}
+
+.records {
+  width: 100%;
+}
+
+.record {
+  font-size: 15px;
+  padding: 18px 0;
+  line-height: 1.6;
+  color: #ceccd8;
+}
+
+.record:last-child {
+  padding-bottom: 6px;
+}
+
+.record + .record {
+  border-top: 1px solid var(--line);
+}
+
+.record-head {
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.record-head a {
+  gap: 3px;
+  color: #c4b1fb;
+  font-size: 13px;
+  font-weight: 500;
+  min-height: 27px;
+}
+
+.detail {
+  margin-top: 3px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.record p {
+  margin-top: 8px;
+  text-wrap: pretty;
+}
+
+.terms {
+  list-style: none;
+  gap: 6px;
+  padding: 0;
+  flex-wrap: wrap;
+  margin-top: 13px;
+}
+
+.terms li {
+  font-size: 12px;
+  padding: 4px 9px;
+  background: #ffffff0c;
+  gap: 5px;
+  border-radius: 7px;
+  color: #d7d5e3;
+}
+
+.terms .matched {
+  background: #5af6c811;
+  color: #8ee9cc;
+}
+
+.record-scroll {
+  min-height: 115px;
+  max-height: 44dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #4c4b5b transparent;
+  padding: 0 12px 0 0;
+  margin: 9px -12px 0 0;
+}
+
+.record-scroll .record {
+  font-size: 14px;
+}
+
+@media (max-width: 720px) {
+  .record-scroll {
+    max-height: 40dvh;
+  }
+}

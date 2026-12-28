@@ -1,0 +1,44 @@
+@import "../styles/base.css";
+@import "../styles/assistant.css";
+@import "../styles/composer.css";
+@import "../styles/transcript.css";
+@import "../styles/records.css";
+@import "../styles/dialogs.css";
+
+/* Shared interaction states follow component defaults. */
+@media (hover: hover) {
+  .primary:not(:disabled):hover,
+  .send:not(:disabled):hover {
+    background: #d4c6ff;
+    box-shadow: 0 0 18px #b091ff21;
+  }
+
+  .profile-link:hover,
+  .link:hover,
+  .record-head a:hover,
+  footer a:hover,
+  footer a:hover span,
+  .status:hover {
+    color: white;
+  }
+
+  .icon:hover,
+  .secondary:hover,
+  .prompts button:hover,
+  .source-button:hover,
+  .presets button:hover,
+  .tabs button:hover {
+    background: #ffffff12;
+    color: white;
+    border-color: #ffffff36;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
