@@ -87,15 +87,5 @@ Matching counts each distinct technology twice and each topic once. Ties keep ca
 - TypeScript checks indexed access, optional fields and missing returns. The browser and Vitest resolve the same aliases from [tsconfig.json](tsconfig.json).
 - The pinned Next.js lint configuration includes React, accessibility and import plugins whose peer ranges stop at ESLint 9. npm reports an ESLint 9 deprecation warning. Upgrade these together when their supported ranges align.
 
-### Verification coverage
-
-| Test layer                                 | What runs                                                                                        | What is simulated                                                                                                |
-| ------------------------------------------ | ------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------- |
-| [Catalog](tests/portfolio.test.ts)         | Search, ranking, source and employer constraints                                                 | Nothing                                                                                                          |
-| [MCP contract](tests/mcp.test.ts)          | AI Connect client, protocol negotiation, Next handler, schema and HTTP failure cases             | A fetch adapter replaces the network hop                                                                         |
-| [Tool policy](tests/tool-policy.test.ts)   | Discovery, annotation checks, duplicate names, tool failures and error redaction                 | A [scripted provider](tests/fixtures/provider.ts) and controlled faults                                          |
-| [Conversation](tests/conversation.test.ts) | Actual SDK guard and loop, MCP, streamed references, cancellation, unsupported claims and errors | Scripted `ProviderSession`                                                                                       |
-| [Chromium](e2e/assistant.spec.ts)          | Production app, real HTTP tools, responsive layouts, focus, keyboard and axe checks              | [Wallet protocol fixture](e2e/wallet.ts) and model. 
-
 - [AI Connect repository](https://github.com/tensorpass/aiconnect) and [Next.js quickstart](https://tensorpass.app/docs/quickstart/nextjs)
 - [MCP tool loop](https://tensorpass.app/docs/guides/mcp-tools), [wallet protocol](https://tensorpass.app/docs/protocol/wallet-provider) and [security model](https://tensorpass.app/docs/security)
